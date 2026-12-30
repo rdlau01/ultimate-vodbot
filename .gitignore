@@ -1,0 +1,22 @@
+# venv & Python cache
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# generated clips & yt-dlp temporary files
+clips/
+match_video_*
+*.info.json
+*.mp4
+*.mkv
+*.webm
+
+# localized history & backups
+processed_history.json
+processed_history.json.bak
+
+# editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
